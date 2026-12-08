@@ -17,34 +17,34 @@ Computer Science Student @ HNU
 
 **🐱 My GitHub Data** 
 
-> 📦 4.6 kB Used in GitHub's Storage 
+> 📦 4.3 kB Used in GitHub's Storage 
  > 
-> 🏆 108 Contributions in the Year 2026
+> 🏆 109 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 9 Public Repositories 
+> 📜 8 Public Repositories 
  > 
 > 🔑 1 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                28 commits          ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
-🌆 Daytime                49 commits          ███████████░░░░░░░░░░░░░░   42.61 % 
-🌃 Evening                38 commits          ████████░░░░░░░░░░░░░░░░░   33.04 % 
+🌞 Morning                28 commits          ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
+🌆 Daytime                49 commits          ██████████░░░░░░░░░░░░░░░   41.88 % 
+🌃 Evening                40 commits          █████████░░░░░░░░░░░░░░░░   34.19 % 
 🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   16 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Tuesday                  27 commits          ██████░░░░░░░░░░░░░░░░░░░   23.48 % 
-Wednesday                36 commits          ████████░░░░░░░░░░░░░░░░░   31.30 % 
-Thursday                 23 commits          █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Friday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-Saturday                 8 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
-Sunday                   1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Monday                   18 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
+Tuesday                  27 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+Wednesday                36 commits          ████████░░░░░░░░░░░░░░░░░   30.77 % 
+Thursday                 23 commits          █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
+Friday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Saturday                 8 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Sunday                   1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 
@@ -102,5 +102,5 @@ Astro                    1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/OMORI-GOHAN/OMORI-GOHAN/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 08:11:39 UTC
+ Last Updated on 08/12/2026 02:00:13 UTC
 <!--END_SECTION:waka-->
