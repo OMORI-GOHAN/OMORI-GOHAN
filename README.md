@@ -9,9 +9,9 @@ Computer Science Student @ HNU
 ## ⌨️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-311%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-323%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-111%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-115%20hrs%2040%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -19,7 +19,7 @@ Computer Science Student @ HNU
 
 > 📦 4.3 kB Used in GitHub's Storage 
  > 
-> 🏆 109 Contributions in the Year 2026
+> 🏆 114 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,21 +30,21 @@ Computer Science Student @ HNU
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                28 commits          ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-🌆 Daytime                49 commits          ██████████░░░░░░░░░░░░░░░   41.88 % 
-🌃 Evening                40 commits          █████████░░░░░░░░░░░░░░░░   34.19 % 
+🌞 Morning                28 commits          ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
+🌆 Daytime                49 commits          ██████████░░░░░░░░░░░░░░░   40.16 % 
+🌃 Evening                45 commits          █████████░░░░░░░░░░░░░░░░   36.89 % 
 🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   18 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-Tuesday                  27 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-Wednesday                36 commits          ████████░░░░░░░░░░░░░░░░░   30.77 % 
-Thursday                 23 commits          █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
-Friday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-Saturday                 8 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
-Sunday                   1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+Monday                   18 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Tuesday                  27 commits          ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
+Wednesday                36 commits          ███████░░░░░░░░░░░░░░░░░░   29.51 % 
+Thursday                 28 commits          ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
+Friday                   4 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Saturday                 8 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+Sunday                   1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 ```
 
 
@@ -54,45 +54,45 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Rust                     29 hrs 26 mins      ██████████████████░░░░░░░   70.84 % 
-Other                    10 hrs 35 mins      ██████░░░░░░░░░░░░░░░░░░░   25.48 % 
-TOML                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-JSON                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
-Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
+Rust                     35 hrs 42 mins      ██████████████████░░░░░░░   73.74 % 
+Other                    10 hrs 34 mins      █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+TOML                     55 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+C++                      45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 
 🔥 Editors: 
-Cursor                   41 hrs 34 mins      █████████████████████████   100.00 % 
+Cursor                   48 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 31 mins (46.98%)
+⏱ AI Coding Time: 21 hrs 7 mins (43.61%)
 
-✍️ 773 lines written by AI, 3,439 lines written by hand (18.35% AI-written)
+✍️ 648 lines written by AI, 3,150 lines written by hand (17.06% AI-written)
 
-🔤 3,751,964 Input Tokens, 124,220 Output Tokens
+🔤 2,867,724 Input Tokens, 104,873 Output Tokens
 
-💵 $16.77 Estimated AI Cost This Week
+💵 $12.99 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 184 AI Prompts
+🧠 15 AI Sessions, 131 AI Prompts
 
-GPT                      853 lines           █████████████████████████   100.00 % 
+GPT                      728 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 18.35% of written lines came from AI
-📝 Concise Prompter — average 37 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🔍 Hands-On Reviewer — 85.33% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 17.06% of written lines came from AI
+📝 Concise Prompter — average 42 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🔍 Hands-On Reviewer — 86.98% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Rust** 
 
 ```text
 Rust                     4 repos             ██████████████░░░░░░░░░░░   57.14 % 
+Astro                    1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 Python                   1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 CSS                      1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Astro                    1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 ```
 
 
@@ -102,5 +102,5 @@ Astro                    1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/OMORI-GOHAN/OMORI-GOHAN/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 03:01:40 UTC
+ Last Updated on 11/12/2026 05:52:30 UTC
 <!--END_SECTION:waka-->
