@@ -9,9 +9,9 @@ Computer Science Student @ HNU
 ## ⌨️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-357%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-361%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-140%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-140%20hrs%2037%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -54,36 +54,36 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Rust                     5 hrs 53 mins       ███████████░░░░░░░░░░░░░░   45.66 % 
-Other                    2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-TOML                     1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
-C++                      1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
-Markdown                 57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.38 % 
+C++                      4 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   35.46 % 
+Rust                     4 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.03 % 
+Other                    2 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
+Markdown                 57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+Python                   54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
 
 🔥 Editors: 
-Cursor                   8 hrs 56 mins       █████████████████████████   100.00 % 
+Cursor                   10 hrs 7 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 mins (3.48%)
+⏱ AI Coding Time: 11 mins (1.56%)
 
-✍️ 138 lines written by AI, 1,105 lines written by hand (11.1% AI-written)
+✍️ 124 lines written by AI, 994 lines written by hand (11.09% AI-written)
 
-🔤 1,312,373 Input Tokens, 106,851 Output Tokens
+🔤 1,176,851 Input Tokens, 75,456 Output Tokens
 
-💵 $12.79 Estimated AI Cost This Week
+💵 $1.28 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 116 AI Prompts
+🧠 12 AI Sessions, 63 AI Prompts
 
-GPT                      124 lines           █████████████████████████   100.00 % 
+GPT                      110 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 11.1% of written lines came from AI
-📝 Concise Prompter — average 57 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🔍 Hands-On Reviewer — 91.73% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 11.09% of written lines came from AI
+📝 Concise Prompter — average 69 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 92.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Rust** 
@@ -102,5 +102,5 @@ CSS                      1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/OMORI-GOHAN/OMORI-GOHAN/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 22:28:30 UTC
+ Last Updated on 29/12/2026 07:07:22 UTC
 <!--END_SECTION:waka-->
