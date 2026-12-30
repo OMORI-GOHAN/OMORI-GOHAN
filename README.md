@@ -27,6 +27,65 @@ Computer Science Student @ HNU
  > 
 > 🔑 1 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                31 commits          ██████░░░░░░░░░░░░░░░░░░░   23.48 % 
+🌆 Daytime                51 commits          ██████████░░░░░░░░░░░░░░░   38.64 % 
+🌃 Evening                50 commits          █████████░░░░░░░░░░░░░░░░   37.88 % 
+🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   21 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
+Tuesday                  28 commits          █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+Wednesday                41 commits          ████████░░░░░░░░░░░░░░░░░   31.06 % 
+Thursday                 28 commits          █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+Friday                   5 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Saturday                 8 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Sunday                   1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+Other                    5 hrs 59 mins       ███████████░░░░░░░░░░░░░░   43.20 % 
+C++                      4 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   35.97 % 
+Markdown                 57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
+Python                   54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
+Rust                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+
+🔥 Editors: 
+Cursor                   13 hrs 52 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 7 hrs 33 mins (54.43%)
+
+✍️ 124 lines written by AI, 994 lines written by hand (11.09% AI-written)
+
+🔤 961,040 Input Tokens, 82,140 Output Tokens
+
+💵 $12.72 Estimated AI Cost This Week
+
+🧠 11 AI Sessions, 61 AI Prompts
+
+GPT                      124 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 11.09% of written lines came from AI
+📝 Concise Prompter — average 75 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 92.76% of changed lines were hand-edited
+```
+
 **I Mostly Code in Rust** 
 
 ```text
@@ -43,5 +102,5 @@ CSS                      1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/OMORI-GOHAN/OMORI-GOHAN/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 06:27:06 UTC
+ Last Updated on 30/12/2026 19:31:41 UTC
 <!--END_SECTION:waka-->
