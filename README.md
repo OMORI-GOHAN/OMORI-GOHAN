@@ -54,22 +54,22 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    8 hrs 28 mins       ████████████████░░░░░░░░░   62.44 % 
-C++                      3 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   27.18 % 
-Rust                     1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-Python                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
+Other                    8 hrs 28 mins       ████████████████░░░░░░░░░   62.57 % 
+C++                      3 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   27.24 % 
+Rust                     1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
 TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🔥 Editors: 
-Cursor                   13 hrs 33 mins      █████████████████████████   100.00 % 
+Cursor                   13 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 38 mins (63.71%)
+⏱ AI Coding Time: 8 hrs 38 mins (63.85%)
 
-✍️ 0 lines written by AI, 473 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 464 lines written by hand (0.0% AI-written)
 
 🔤 1,074,225 Input Tokens, 68,782 Output Tokens
 
@@ -102,5 +102,5 @@ CSS                      1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/OMORI-GOHAN/OMORI-GOHAN/main/assets/bar_graph.png)
 
 
- Last Updated on 01/01/2027 19:52:36 UTC
+ Last Updated on 02/01/2027 06:15:33 UTC
 <!--END_SECTION:waka-->
